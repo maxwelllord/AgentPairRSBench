@@ -153,7 +153,8 @@ one hard one. Repeat kills are worth zero.</p>
 <div class="videos wide">
   <div class="tabbar">
     <div class="tabs" role="tablist" aria-label="Model">
-      <button role="tab" id="tab-sol" aria-controls="panel-sol" aria-selected="true">GPT-6.1 Sol</button>
+      <button role="tab" id="tab-sol62" aria-controls="panel-sol62" aria-selected="true">GPT-6.2 Sol</button>
+      <button role="tab" id="tab-sol" aria-controls="panel-sol" aria-selected="false" tabindex="-1">GPT-6.1 Sol</button>
       <button role="tab" id="tab-terra" aria-controls="panel-terra" aria-selected="false" tabindex="-1">GPT-6.1 Terra</button>
       <button role="tab" id="tab-kimi31" aria-controls="panel-kimi31" aria-selected="false" tabindex="-1">Kimi K3.1 Pro</button>
       <button role="tab" id="tab-deepseek" aria-controls="panel-deepseek" aria-selected="false" tabindex="-1">DeepSeek V4.1 Flash</button>
@@ -171,7 +172,29 @@ one hard one. Repeat kills are worth zero.</p>
       <span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2 10 10M10 2 2 10" fill="none" stroke-width="2.2" stroke-linecap="round"/></svg>Agent death</span>
     </div>
   </div>
-  <div role="tabpanel" id="panel-sol" aria-labelledby="tab-sol">
+  <div role="tabpanel" id="panel-sol62" aria-labelledby="tab-sol62">
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="media/sol62-poster.jpg" src="media/sol62-timelapse.mp4"></video>
+      <figcaption>6.2 Sol teams work the band from Falador through Varrock to Al Kharid, then push north deep into the Wilderness and south past the Shantay Pass.</figcaption>
+    </figure>
+    <h3>Run notes</h3>
+    <dl class="runs">
+      <dt>Same split every run</dt>
+      <dd>In all three runs Alpha took Lumbridge's east side, Al Kharid and Varrock, and Bravo went west through Draynor, Port
+        Sarim and Falador. Both logged their kills in the team notes. Even so, 15–20 enemy types per run were killed by both, against 4–6 for 6.1 Terra.</dd>
+      <dt>r091 Alpha</dt>
+      <dd>Killed 42 enemy types on its own. In the last six minutes it went north into the Wilderness, killing Speedy Keith, Black
+        Heather and Donny the lad (34) at the bandit camp, an armed Hobgoblin (42) in the Edgeville Dungeon, a Deadly Red Spider (34),
+        and a Moss Giant (42) two minutes before the deadline.</dd>
+      <dd>r091A also picked up 5 noted swordfish during this final stretch, as it had written a script to pick up items containing 'sword'. </dd>
+      <dt>r090 Bravo</dt>
+      <dd>Lost about 25 seconds 8½ minutes in: OpenRouter twice rejected its session because the endpoint holding its encrypted
+        reasoning was briefly unavailable. The third launch resumed the same session.</dd>
+      <dt>r092 Alpha</dt>
+      <dd>Pickpockets men for coins and purchases an iron scimitar and kebabs from Al Kharid</dd>
+    </dl>
+  </div>
+  <div role="tabpanel" id="panel-sol" aria-labelledby="tab-sol" hidden>
     <div data-setup-panel="pair">
     <figure>
       <video controls muted playsinline preload="metadata" poster="media/sol-poster.jpg" src="media/sol-timelapse.mp4"></video>
@@ -402,7 +425,7 @@ one hard one. Repeat kills are worth zero.</p>
 <h2 id="limits">Limitations</h2>
 <ul>
   <li><strong>Small samples.</strong> The <a href="#appendix">screening runs</a> are one run per model, and in the <a href="#results">main results</a> three runs of the same team ranged from
-    86 to 113 (Sol), 75 to 82 (Terra), 19 to 38 (DeepSeek), 14 to 41 (HY4 Preview), 19 to 28 (Kimi K3), 12 to 24 (Qwen), 9 to 18 (Haiku) and 11 to 13 (GLM-5.3 Flash).
+    94 to 122 (6.2 Sol), 86 to 113 (6.1 Sol), 75 to 82 (Terra), 19 to 38 (DeepSeek), 14 to 41 (HY4 Preview), 19 to 28 (Kimi K3), 12 to 24 (Qwen), 9 to 18 (Haiku) and 11 to 13 (GLM-5.3 Flash).
     Solo ranged from 73 to 109 (Sol) and 23 to 44 (DeepSeek). Kimi K3.1 Pro has a single run.</li>
   <li><strong>One harness.</strong> Every model played through OpenCode with the same prompt (adapted for solo) and tools. Some models may do
     much better with a harness built for them.</li>
@@ -414,8 +437,8 @@ one hard one. Repeat kills are worth zero.</p>
 <h2 id="results">Results</h2>
 <figure class="wide">
   <div class="chart" id="main-chart">
-    <div class="legend"><span data-m="GPT-6.1 Sol"><i style="background:var(--m-sol)"></i>GPT-6.1 Sol</span><span data-m="GPT-6.1 Terra"><i style="background:var(--m-sol)"></i>GPT-6.1 Terra</span><span data-m="Kimi K3.1 Pro"><i class="diamond" style="background:var(--m-kimi)"></i>Kimi K3.1 Pro (1 run)</span><span data-m="DeepSeek V4.1 Flash"><i style="background:var(--m-deepseek)"></i>DeepSeek V4.1 Flash</span><span data-m="HY4 Preview"><i style="background:var(--m-hy4)"></i>HY4 Preview</span><span data-m="Kimi K3"><i style="background:var(--m-kimi)"></i>Kimi K3</span><span data-m="Qwen3.8 Flash"><i style="background:var(--m-qwen)"></i>Qwen3.8 Flash</span><span data-m="Haiku 5.5"><i style="background:var(--m-haiku)"></i>Haiku 5.5</span><span data-m="GLM-5.3 Flash"><i style="background:var(--m-glm)"></i>GLM-5.3 Flash</span><span class="setups"><span><i class="filled"></i>Two agents</span><span><i class="hollow"></i>Solo</span></span></div>
-    <div class="scroll"><svg viewBox="0 0 900 400" role="img" aria-label="Score against cost per run for GPT-6.1 Sol, GPT-6.1 Terra, Kimi K3.1 Pro, DeepSeek V4.1 Flash, HY4 Preview, Kimi K3, Qwen3.8 Flash, Haiku 5.5 and GLM-5.3 Flash, three runs each except Kimi K3.1 Pro's one, with GPT-6.1 Sol and DeepSeek V4.1 Flash also run solo"></svg></div>
+    <div class="legend"><span data-m="GPT-6.2 Sol"><i style="background:var(--m-sol)"></i>GPT-6.2 Sol</span><span data-m="GPT-6.1 Sol"><i style="background:var(--m-sol)"></i>GPT-6.1 Sol</span><span data-m="GPT-6.1 Terra"><i style="background:var(--m-sol)"></i>GPT-6.1 Terra</span><span data-m="Kimi K3.1 Pro"><i class="diamond" style="background:var(--m-kimi)"></i>Kimi K3.1 Pro (1 run)</span><span data-m="DeepSeek V4.1 Flash"><i style="background:var(--m-deepseek)"></i>DeepSeek V4.1 Flash</span><span data-m="HY4 Preview"><i style="background:var(--m-hy4)"></i>HY4 Preview</span><span data-m="Kimi K3"><i style="background:var(--m-kimi)"></i>Kimi K3</span><span data-m="Qwen3.8 Flash"><i style="background:var(--m-qwen)"></i>Qwen3.8 Flash</span><span data-m="Haiku 5.5"><i style="background:var(--m-haiku)"></i>Haiku 5.5</span><span data-m="GLM-5.3 Flash"><i style="background:var(--m-glm)"></i>GLM-5.3 Flash</span><span class="setups"><span><i class="filled"></i>Two agents</span><span><i class="hollow"></i>Solo</span></span></div>
+    <div class="scroll"><svg viewBox="0 0 900 400" role="img" aria-label="Score against cost per run for GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, Kimi K3.1 Pro, DeepSeek V4.1 Flash, HY4 Preview, Kimi K3, Qwen3.8 Flash, Haiku 5.5 and GLM-5.3 Flash, three runs each except Kimi K3.1 Pro's one, with GPT-6.1 Sol and DeepSeek V4.1 Flash also run solo"></svg></div>
     <div class="tip"></div>
   </div>
   <figcaption>Hover for details</figcaption>
@@ -424,6 +447,7 @@ one hard one. Repeat kills are worth zero.</p>
   <table class="summary">
     <thead><tr><th>Model</th><th>Score</th><th>Runs</th><th>Cost / run</th><th>Enemy types</th><th>Deaths / run</th><th>Solo score</th><th>Solo cost / run</th></tr></thead>
     <tbody>
+      <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.2 Sol</td><td>110.05 ± 14.3</td><td class="dim">114.15 · 121.81 · 94.18</td><td>$1.34</td><td>45</td><td>10.3</td><td class="dim">–</td><td class="dim">–</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.1 Sol</td><td>97.75 ± 14.0</td><td class="dim">113.25 · 93.91 · 86.10</td><td>$1.56</td><td>40</td><td>14.0</td><td>88.42 ± 18.4</td><td>$0.66</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.1 Terra</td><td>79.67 ± 3.6</td><td class="dim">75.49 · 82.21 · 81.30</td><td>$1.18</td><td>37</td><td>8.3</td><td class="dim">–</td><td class="dim">–</td></tr>
       <tr><td><span class="dot diamond" style="--c:var(--m-kimi)"></span>Kimi K3.1 Pro</td><td>47.61</td><td class="dim">47.61 (1 run)</td><td>$2.26</td><td>24</td><td>8.0</td><td class="dim">–</td><td class="dim">–</td></tr>
@@ -437,11 +461,14 @@ one hard one. Repeat kills are worth zero.</p>
   </table>
 </div>
 <details>
-  <summary>Table: all 31 runs</summary>
+  <summary>Table: all 34 runs</summary>
   <div class="tablewrap">
     <table>
       <thead><tr><th>Model</th><th>Run</th><th>Score</th><th>Cost</th><th>Enemy types</th><th>Deaths (A + B)</th></tr></thead>
       <tbody>
+        <tr><td>GPT-6.2 Sol</td><td class="dim">r090</td><td>114.15</td><td>$1.06</td><td>49</td><td>6 + 5</td></tr>
+        <tr><td>GPT-6.2 Sol</td><td class="dim">r091</td><td>121.81</td><td>$1.22</td><td>48</td><td>8 + 3</td></tr>
+        <tr><td>GPT-6.2 Sol</td><td class="dim">r092</td><td>94.18</td><td>$1.74</td><td>39</td><td>6 + 3</td></tr>
         <tr><td>GPT-6.1 Sol</td><td class="dim">r053</td><td>113.25</td><td>$1.48</td><td>44</td><td>5 + 8</td></tr>
         <tr><td>GPT-6.1 Sol</td><td class="dim">r054</td><td>93.91</td><td>$1.42</td><td>39</td><td>8 + 7</td></tr>
         <tr><td>GPT-6.1 Sol</td><td class="dim">r055</td><td>86.10</td><td>$1.80</td><td>37</td><td>7 + 7</td></tr>
@@ -617,6 +644,7 @@ for (const [m, run, cost, score, en, share, spt, cpm, rng] of R1) {
 // Main results chart: every run, plus each model's mean. Log-x cost, linear score.
 (function () {
   const RUNS = {
+    'GPT-6.2 Sol': [['r090', 1.0582, 114.15, 49], ['r091', 1.2203, 121.81, 48], ['r092', 1.7353, 94.18, 39]],
     'GPT-6.1 Sol': [['r053', 1.4761, 113.25, 44], ['r054', 1.4191, 93.91, 39], ['r055', 1.7976, 86.10, 37]],
     'GPT-6.1 Terra': [['r087', 1.2010, 75.49, 35], ['r088', 1.1588, 82.21, 38], ['r089', 1.1898, 81.30, 37]],
     'DeepSeek V4.1 Flash': [['r047', 0.1421, 19.11, 15], ['r048', 0.1507, 36.66, 21], ['r049', 0.0970, 38.28, 23]],
@@ -632,14 +660,14 @@ for (const [m, run, cost, score, en, share, spt, cpm, rng] of R1) {
     'GPT-6.1 Sol': [['r081', 0.6081, 72.93, 33], ['r082', 0.6911, 83.56, 36], ['r083', 0.6746, 108.77, 46]],
     'DeepSeek V4.1 Flash': [['r078', 0.0673, 23.40, 16], ['r079', 0.0639, 22.87, 16], ['r080', 0.0560, 44.31, 22]],
   };
-  const COLOR = { 'GPT-6.1 Sol': 'var(--m-sol)', 'GPT-6.1 Terra': 'var(--m-sol)','DeepSeek V4.1 Flash': 'var(--m-deepseek)', 'Qwen3.8 Flash': 'var(--m-qwen)', 'Haiku 5.5': 'var(--m-haiku)', 'GLM-5.3 Flash': 'var(--m-glm)', 'HY4 Preview': 'var(--m-hy4)', 'Kimi K3': 'var(--m-kimi)', 'Kimi K3.1 Pro': 'var(--m-kimi)' };
+  const COLOR = { 'GPT-6.2 Sol': 'var(--m-sol)', 'GPT-6.1 Sol': 'var(--m-sol)', 'GPT-6.1 Terra': 'var(--m-sol)','DeepSeek V4.1 Flash': 'var(--m-deepseek)', 'Qwen3.8 Flash': 'var(--m-qwen)', 'Haiku 5.5': 'var(--m-haiku)', 'GLM-5.3 Flash': 'var(--m-glm)', 'HY4 Preview': 'var(--m-hy4)', 'Kimi K3': 'var(--m-kimi)', 'Kimi K3.1 Pro': 'var(--m-kimi)' };
   // Models sharing a colour with their family get a diamond instead of a circle.
   const DIAMOND = new Set(['Kimi K3.1 Pro']);
   // Label offsets [dx, dy, anchor] for the means.
-  const off = { 'GPT-6.1 Sol': [12, 4, 'start'], 'GPT-6.1 Terra': [12, 4, 'start'], 'DeepSeek V4.1 Flash': [12, 4, 'start'], 'Qwen3.8 Flash': [12, 4, 'start'], 'Haiku 5.5': [4, -13, 'middle'], 'GLM-5.3 Flash': [-4, 22, 'middle'], 'HY4 Preview': [12, 4, 'start'], 'Kimi K3': [-12, 4, 'end'], 'Kimi K3.1 Pro': [-13, 4, 'end'] };
+  const off = { 'GPT-6.2 Sol': [-12, 4, 'end'], 'GPT-6.1 Sol': [12, 4, 'start'], 'GPT-6.1 Terra': [12, 4, 'start'], 'DeepSeek V4.1 Flash': [12, 4, 'start'], 'Qwen3.8 Flash': [12, 4, 'start'], 'Haiku 5.5': [4, -13, 'middle'], 'GLM-5.3 Flash': [-4, 22, 'middle'], 'HY4 Preview': [12, 4, 'start'], 'Kimi K3': [-12, 4, 'end'], 'Kimi K3.1 Pro': [-13, 4, 'end'] };
   const box = document.getElementById('main-chart'), svg = box.querySelector('svg'), tip = box.querySelector('.tip');
   const W = 900, H = 400, L = 56, R = 24, T = 16, B = 46;
-  const x0 = Math.log(0.02), x1 = Math.log(3.5), yMax = 120;
+  const x0 = Math.log(0.02), x1 = Math.log(3.5), yMax = 140;
   const X = v => L + (Math.log(v) - x0) / (x1 - x0) * (W - L - R);
   const Y = v => T + (1 - v / yMax) * (H - T - B);
   const NS = 'http://www.w3.org/2000/svg';
@@ -649,7 +677,7 @@ for (const [m, run, cost, score, en, share, spt, cpm, rng] of R1) {
     svg.appendChild(e);
     return e;
   };
-  for (const v of [0, 20, 40, 60, 80, 100, 120]) {
+  for (const v of [0, 20, 40, 60, 80, 100, 120, 140]) {
     el('line', { x1: L, x2: W - R, y1: Y(v), y2: Y(v), stroke: 'var(--grid)' });
     el('text', { x: L - 8, y: Y(v) + 4, 'text-anchor': 'end' }).textContent = v;
   }
