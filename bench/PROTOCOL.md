@@ -9,7 +9,8 @@ starts a new series, with its own name and run range, and existing results are n
 Run labels so far: `ds-clean` (DeepSeek V4.1 Flash), `sol-clean` (GPT-6.1 Sol), `qwen-clean`,
 `haiku-clean`, `glm-flash-clean`, `hy4-clean` (HY4 Preview), `kimi-clean` (Kimi K3), `kimi31-pro-clean`
 (Kimi K3.1 Pro, one run only: r076),
-`terra-clean` (GPT-6.1 Terra, through OpenAI's API: see below).
+`terra-clean` (GPT-6.1 Terra, through OpenAI's API: see below), `sol62-clean` (GPT-6.2 Sol),
+`mistral-flash-clean` (Mistral 5 Flash), `ds1214-clean` (DeepSeek V4.1 Flash 1214).
 
 ## Fixed conditions
 
@@ -131,7 +132,10 @@ Excluded runs are rerun under the same conditions, and the page says which runs 
 
 - **Score, enemy types, kills:** from `results.json`. To rescore a run, use `bun bench/score.ts runs/<run>`.
 - **Mean and ±:** the mean of the three runs and the sample standard deviation.
-- **Cost:** `costUsd` in `results.json`, which is the token counts × `PRICING`. The exception is a model
+- **Cost:** `costUsd` in `results.json`, which is the token counts × `PRICING`, plus any subagents. `costUsd`
+  counts only the agents' own sessions: if a transcript has `"tool":"task"` calls, price the child sessions
+  they name (`state.metadata.sessionId`) from the `session` table of `~/.local/share/opencode/opencode.db`
+  (read-only) and add them. So far only Mistral 5 Flash has used subagents (r093, r094). The exception is a model
   whose costs are actual charges (Kimi K3), which the note under the table says.
 - **Deaths:** `python -I bench/deaths.py runs/<a> runs/<b> runs/<c>`, giving Alpha + Bravo per run.
 - **Per-agent kills:** the ledger lines in `runs/<run>/kills.jsonl` (`killer`). Use these to check run-note
@@ -163,9 +167,9 @@ Models appear in order of mean score everywhere: tabs, legend, summary table, al
    - a new `--m-<slug>` token, with a dark-mode value in both dark blocks;
    - validate the full palette with the dataviz skill's validator, `--pairs all`: `--mode light --surface
      "#ffffff"`, then `--mode dark --surface "#1b1f24"`;
-   - seven colours is the limit. A newer model of a family already on the chart reuses the family's colour with a
-     diamond marker (`DIAMOND` in the chart code, `class="diamond"` on its legend and table dots), as Kimi K3.1 Pro
-     does beside Kimi K3. Otherwise an eighth model needs a redesign.
+   - eight colours is the limit (Mistral took the eighth, magenta, which passes `--pairs all` in both modes). A newer
+     model of a family already on the chart reuses the family's colour with a diamond marker (`DIAMOND` in the chart code, `class="diamond"` on its legend and table dots), as Kimi K3.1 Pro
+     does beside Kimi K3. Otherwise a ninth family needs a redesign.
    - a model with fewer than three runs says so in its run notes (`n = 1`), its legend entry, the chart caption
      and the table note, and shows no ±.
 4. **Tables:** a row in the summary table (mean score ± sd, the three run scores, cost, enemy types, deaths per

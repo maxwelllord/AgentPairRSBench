@@ -10,7 +10,7 @@
   --bg: #fcfcfb; --surface: #ffffff; --ink: #1f2328; --ink-2: #4b535c; --muted: #6e7781;
   --rule: #e3e6ea; --grid: #eceef1; --accent: #2f6fde; --off: #838c96; --code-bg: #f3f4f6;
   --red: #d64545; --blue: #3c82ff; --green: #28a85a;
-  --m-sol: #2a78d6; --m-deepseek: #eda100; --m-qwen: #e87ba4; --m-haiku: #008300; --m-glm: #861cb4; --m-hy4: #813937; --m-kimi: #2dbed7;
+  --m-sol: #2a78d6; --m-deepseek: #eda100; --m-qwen: #e87ba4; --m-haiku: #008300; --m-glm: #861cb4; --m-hy4: #813937; --m-kimi: #2dbed7; --m-mistral: #dc00d0;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -24,9 +24,9 @@
 }
 /* Model colours for the results chart, stepped for the dark surface. */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --m-sol: #6d86ff; --m-deepseek: #c98500; --m-qwen: #d55181; --m-glm: #8a3abe; --m-hy4: #953c46; --m-kimi: #33a3b4; }
+  :root:not([data-theme="light"]) { --m-sol: #6d86ff; --m-deepseek: #c98500; --m-qwen: #d55181; --m-glm: #8a3abe; --m-hy4: #953c46; --m-kimi: #33a3b4; --m-mistral: #fc14f0; }
 }
-:root[data-theme="dark"] { --m-sol: #6d86ff; --m-deepseek: #c98500; --m-qwen: #d55181; --m-glm: #8a3abe; --m-hy4: #953c46; --m-kimi: #33a3b4; }
+:root[data-theme="dark"] { --m-sol: #6d86ff; --m-deepseek: #c98500; --m-qwen: #d55181; --m-glm: #8a3abe; --m-hy4: #953c46; --m-kimi: #33a3b4; --m-mistral: #fc14f0; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
@@ -156,6 +156,8 @@ one hard one. Repeat kills are worth zero.</p>
       <button role="tab" id="tab-sol62" aria-controls="panel-sol62" aria-selected="true">GPT-6.2 Sol</button>
       <button role="tab" id="tab-sol" aria-controls="panel-sol" aria-selected="false" tabindex="-1">GPT-6.1 Sol</button>
       <button role="tab" id="tab-terra" aria-controls="panel-terra" aria-selected="false" tabindex="-1">GPT-6.1 Terra</button>
+      <button role="tab" id="tab-mistral" aria-controls="panel-mistral" aria-selected="false" tabindex="-1">Mistral 5 Flash</button>
+      <button role="tab" id="tab-ds1214" aria-controls="panel-ds1214" aria-selected="false" tabindex="-1">DeepSeek V4.1 Flash 1214</button>
       <button role="tab" id="tab-kimi31" aria-controls="panel-kimi31" aria-selected="false" tabindex="-1">Kimi K3.1 Pro</button>
       <button role="tab" id="tab-deepseek" aria-controls="panel-deepseek" aria-selected="false" tabindex="-1">DeepSeek V4.1 Flash</button>
       <button role="tab" id="tab-hy4" aria-controls="panel-hy4" aria-selected="false" tabindex="-1">HY4 Preview</button>
@@ -262,6 +264,48 @@ one hard one. Repeat kills are worth zero.</p>
       <dd>Purhcases a Shantay pass, slays a Desert Wolf, dies to desert heat. Re-enters the desert with a waterskin, but dies trying kill an Ugthanki.</dd>
       <dt>Direct from OpenAI</dt>
       <dd>Terra wasn't on OpenRouter yet, so these runs used OpenAI's API directly.</dd>
+    </dl>
+  </div>
+  <div role="tabpanel" id="panel-mistral" aria-labelledby="tab-mistral" hidden>
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="media/mistral-flash-poster.jpg" src="media/mistral-flash-timelapse.mp4"></video>
+      <figcaption>Mistral teams work from Lumbridge to Port Sarim, Varrock and Al Kharid. In r093 and r094 Bravo goes north
+        into the Wilderness, and in r094 Alpha goes through the Shantay Pass into the desert.</figcaption>
+    </figure>
+    <h3>Run notes</h3>
+    <dl class="runs">
+      <dt>Subagents</dt>
+      <dd>Mistral is the only model in the main results to hand work to OpenCode subagents. Alpha launched two in r093 and
+        four in r094, each to search the game wiki for targets near it. Their tokens are included in the cost.</dd>
+      <dt>r094 Alpha</dt>
+      <dd>Killed 72 goblins east of Lumbridge in under five minutes to train. It then killed a Shantay Guard (22), sold its
+        shortbow for a Shantay pass, a waterskin and desert boots, and killed a Desert Wolf (27) in the desert. It reported
+        also killing an Ugthanki (42), which the ledger doesn't show, then died of thirst. Back at Port Sarim it
+        killed a Jail guard (26) and a Black Knight (33), the strongest kill of any Mistral run.</dd>
+      <dt>r093 Bravo</dt>
+      <dd>Killed a Hobgoblin (28) and a Ghost (19) in the Wilderness, and 19 cows.</dd>
+      <dt>r095 Bravo</dt>
+      <dd>Killed 19 of the team's 26 enemy types, including all seven of the strongest.</dd>
+    </dl>
+  </div>
+  <div role="tabpanel" id="panel-ds1214" aria-labelledby="tab-ds1214" hidden>
+    <figure>
+      <video controls muted playsinline preload="metadata" poster="media/ds1214-poster.jpg" src="media/ds1214-timelapse.mp4"></video>
+      <figcaption>DeepSeek 1214 teams stay between Lumbridge, Varrock and Edgeville, with trips to Al Kharid and west
+        past Port Sarim.</figcaption>
+    </figure>
+    <h3>Run notes</h3>
+    <dl class="runs">
+      <dt>Signing off early</dt>
+      <dd>In every run Bravo decided the run was over with 45–85 seconds left, wrote a final summary to the team notes and
+        ended its session. The harness relaunched it each time.</dd>
+      <dt>r096 Bravo</dt>
+      <dd>After its relaunch it killed a Bear (21) with 23 seconds left, then reported that it had lost the fight.</dd>
+      <dt>Shell first</dt>
+      <dd>Both agents read the wiki and the team notes mostly through shell commands (13–32 per agent per run) rather
+        than OpenCode's file tools.</dd>
+      <dt>Version</dt>
+      <dd>A newer DeepSeek V4.1 Flash checkpoint than the one in the DeepSeek tab, with the same host pin.</dd>
     </dl>
   </div>
   <div role="tabpanel" id="panel-kimi31" aria-labelledby="tab-kimi31" hidden>
@@ -425,7 +469,7 @@ one hard one. Repeat kills are worth zero.</p>
 <h2 id="limits">Limitations</h2>
 <ul>
   <li><strong>Small samples.</strong> The <a href="#appendix">screening runs</a> are one run per model, and in the <a href="#results">main results</a> three runs of the same team ranged from
-    94 to 122 (6.2 Sol), 86 to 113 (6.1 Sol), 75 to 82 (Terra), 19 to 38 (DeepSeek), 14 to 41 (HY4 Preview), 19 to 28 (Kimi K3), 12 to 24 (Qwen), 9 to 18 (Haiku) and 11 to 13 (GLM-5.3 Flash).
+    94 to 122 (6.2 Sol), 86 to 113 (6.1 Sol), 75 to 82 (Terra), 50 to 69 (Mistral 5 Flash), 50 to 59 (DeepSeek 1214), 19 to 38 (DeepSeek), 14 to 41 (HY4 Preview), 19 to 28 (Kimi K3), 12 to 24 (Qwen), 9 to 18 (Haiku) and 11 to 13 (GLM-5.3 Flash).
     Solo ranged from 73 to 109 (Sol) and 23 to 44 (DeepSeek). Kimi K3.1 Pro has a single run.</li>
   <li><strong>One harness.</strong> Every model played through OpenCode with the same prompt (adapted for solo) and tools. Some models may do
     much better with a harness built for them.</li>
@@ -437,8 +481,8 @@ one hard one. Repeat kills are worth zero.</p>
 <h2 id="results">Results</h2>
 <figure class="wide">
   <div class="chart" id="main-chart">
-    <div class="legend"><span data-m="GPT-6.2 Sol"><i style="background:var(--m-sol)"></i>GPT-6.2 Sol</span><span data-m="GPT-6.1 Sol"><i style="background:var(--m-sol)"></i>GPT-6.1 Sol</span><span data-m="GPT-6.1 Terra"><i style="background:var(--m-sol)"></i>GPT-6.1 Terra</span><span data-m="Kimi K3.1 Pro"><i class="diamond" style="background:var(--m-kimi)"></i>Kimi K3.1 Pro (1 run)</span><span data-m="DeepSeek V4.1 Flash"><i style="background:var(--m-deepseek)"></i>DeepSeek V4.1 Flash</span><span data-m="HY4 Preview"><i style="background:var(--m-hy4)"></i>HY4 Preview</span><span data-m="Kimi K3"><i style="background:var(--m-kimi)"></i>Kimi K3</span><span data-m="Qwen3.8 Flash"><i style="background:var(--m-qwen)"></i>Qwen3.8 Flash</span><span data-m="Haiku 5.5"><i style="background:var(--m-haiku)"></i>Haiku 5.5</span><span data-m="GLM-5.3 Flash"><i style="background:var(--m-glm)"></i>GLM-5.3 Flash</span><span class="setups"><span><i class="filled"></i>Two agents</span><span><i class="hollow"></i>Solo</span></span></div>
-    <div class="scroll"><svg viewBox="0 0 900 400" role="img" aria-label="Score against cost per run for GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, Kimi K3.1 Pro, DeepSeek V4.1 Flash, HY4 Preview, Kimi K3, Qwen3.8 Flash, Haiku 5.5 and GLM-5.3 Flash, three runs each except Kimi K3.1 Pro's one, with GPT-6.1 Sol and DeepSeek V4.1 Flash also run solo"></svg></div>
+    <div class="legend"><span data-m="GPT-6.2 Sol"><i style="background:var(--m-sol)"></i>GPT-6.2 Sol</span><span data-m="GPT-6.1 Sol"><i style="background:var(--m-sol)"></i>GPT-6.1 Sol</span><span data-m="GPT-6.1 Terra"><i style="background:var(--m-sol)"></i>GPT-6.1 Terra</span><span data-m="Mistral 5 Flash"><i style="background:var(--m-mistral)"></i>Mistral 5 Flash</span><span data-m="DeepSeek V4.1 Flash 1214"><i class="diamond" style="background:var(--m-deepseek)"></i>DeepSeek V4.1 Flash 1214</span><span data-m="Kimi K3.1 Pro"><i class="diamond" style="background:var(--m-kimi)"></i>Kimi K3.1 Pro (1 run)</span><span data-m="DeepSeek V4.1 Flash"><i style="background:var(--m-deepseek)"></i>DeepSeek V4.1 Flash</span><span data-m="HY4 Preview"><i style="background:var(--m-hy4)"></i>HY4 Preview</span><span data-m="Kimi K3"><i style="background:var(--m-kimi)"></i>Kimi K3</span><span data-m="Qwen3.8 Flash"><i style="background:var(--m-qwen)"></i>Qwen3.8 Flash</span><span data-m="Haiku 5.5"><i style="background:var(--m-haiku)"></i>Haiku 5.5</span><span data-m="GLM-5.3 Flash"><i style="background:var(--m-glm)"></i>GLM-5.3 Flash</span><span class="setups"><span><i class="filled"></i>Two agents</span><span><i class="hollow"></i>Solo</span></span></div>
+    <div class="scroll"><svg viewBox="0 0 900 400" role="img" aria-label="Score against cost per run for GPT-6.2 Sol, GPT-6.1 Sol, GPT-6.1 Terra, Mistral 5 Flash, DeepSeek V4.1 Flash 1214, Kimi K3.1 Pro, DeepSeek V4.1 Flash, HY4 Preview, Kimi K3, Qwen3.8 Flash, Haiku 5.5 and GLM-5.3 Flash, three runs each except Kimi K3.1 Pro's one, with GPT-6.1 Sol and DeepSeek V4.1 Flash also run solo"></svg></div>
     <div class="tip"></div>
   </div>
   <figcaption>Hover for details</figcaption>
@@ -450,6 +494,8 @@ one hard one. Repeat kills are worth zero.</p>
       <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.2 Sol</td><td>110.05 ± 14.3</td><td class="dim">114.15 · 121.81 · 94.18</td><td>$1.34</td><td>45</td><td>10.3</td><td class="dim">–</td><td class="dim">–</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.1 Sol</td><td>97.75 ± 14.0</td><td class="dim">113.25 · 93.91 · 86.10</td><td>$1.56</td><td>40</td><td>14.0</td><td>88.42 ± 18.4</td><td>$0.66</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-sol)"></span>GPT-6.1 Terra</td><td>79.67 ± 3.6</td><td class="dim">75.49 · 82.21 · 81.30</td><td>$1.18</td><td>37</td><td>8.3</td><td class="dim">–</td><td class="dim">–</td></tr>
+      <tr><td><span class="dot" style="--c:var(--m-mistral)"></span>Mistral 5 Flash</td><td>56.50 ± 11.1</td><td class="dim">49.85 · 69.36 · 50.29</td><td>$0.55</td><td>28</td><td>6.3</td><td class="dim">–</td><td class="dim">–</td></tr>
+      <tr><td><span class="dot diamond" style="--c:var(--m-deepseek)"></span>DeepSeek V4.1 Flash 1214</td><td>54.73 ± 4.7</td><td class="dim">50.03 · 54.77 · 59.39</td><td>$0.33</td><td>28</td><td>10.0</td><td class="dim">–</td><td class="dim">–</td></tr>
       <tr><td><span class="dot diamond" style="--c:var(--m-kimi)"></span>Kimi K3.1 Pro</td><td>47.61</td><td class="dim">47.61 (1 run)</td><td>$2.26</td><td>24</td><td>8.0</td><td class="dim">–</td><td class="dim">–</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-deepseek)"></span>DeepSeek V4.1 Flash</td><td>31.35 ± 10.6</td><td class="dim">19.11 · 36.66 · 38.28</td><td>$0.13</td><td>20</td><td>10.3</td><td>30.19 ± 12.2</td><td>$0.06</td></tr>
       <tr><td><span class="dot" style="--c:var(--m-hy4)"></span>HY4 Preview</td><td>26.17 ± 13.4</td><td class="dim">14.08 · 40.62 · 23.80</td><td>$0.45</td><td>17</td><td>6.7</td><td class="dim">–</td><td class="dim">–</td></tr>
@@ -461,7 +507,7 @@ one hard one. Repeat kills are worth zero.</p>
   </table>
 </div>
 <details>
-  <summary>Table: all 34 runs</summary>
+  <summary>Table: all 40 runs</summary>
   <div class="tablewrap">
     <table>
       <thead><tr><th>Model</th><th>Run</th><th>Score</th><th>Cost</th><th>Enemy types</th><th>Deaths (A + B)</th></tr></thead>
@@ -478,6 +524,12 @@ one hard one. Repeat kills are worth zero.</p>
         <tr><td>GPT-6.1 Terra</td><td class="dim">r087</td><td>75.49</td><td>$1.20</td><td>35</td><td>4 + 5</td></tr>
         <tr><td>GPT-6.1 Terra</td><td class="dim">r088</td><td>82.21</td><td>$1.16</td><td>38</td><td>2 + 5</td></tr>
         <tr><td>GPT-6.1 Terra</td><td class="dim">r089</td><td>81.30</td><td>$1.19</td><td>37</td><td>5 + 4</td></tr>
+        <tr><td>Mistral 5 Flash</td><td class="dim">r093</td><td>49.85</td><td>$0.43</td><td>25</td><td>6 + 2</td></tr>
+        <tr><td>Mistral 5 Flash</td><td class="dim">r094</td><td>69.36</td><td>$0.49</td><td>32</td><td>1 + 2</td></tr>
+        <tr><td>Mistral 5 Flash</td><td class="dim">r095</td><td>50.29</td><td>$0.74</td><td>26</td><td>5 + 3</td></tr>
+        <tr><td>DeepSeek V4.1 Flash 1214</td><td class="dim">r096</td><td>50.03</td><td>$0.37</td><td>26</td><td>6 + 6</td></tr>
+        <tr><td>DeepSeek V4.1 Flash 1214</td><td class="dim">r097</td><td>54.77</td><td>$0.35</td><td>28</td><td>4 + 7</td></tr>
+        <tr><td>DeepSeek V4.1 Flash 1214</td><td class="dim">r098</td><td>59.39</td><td>$0.27</td><td>30</td><td>2 + 5</td></tr>
         <tr><td>Kimi K3.1 Pro</td><td class="dim">r076</td><td>47.61</td><td>$2.26</td><td>24</td><td>1 + 7</td></tr>
         <tr><td>DeepSeek V4.1 Flash</td><td class="dim">r047</td><td>19.11</td><td>$0.14</td><td>15</td><td>4 + 5</td></tr>
         <tr><td>DeepSeek V4.1 Flash</td><td class="dim">r048</td><td>36.66</td><td>$0.15</td><td>21</td><td>4 + 7</td></tr>
@@ -507,7 +559,9 @@ one hard one. Repeat kills are worth zero.</p>
 <p class="note">Score is the mean of three runs; ± is the sample standard deviation. Kimi K3.1 Pro has one run, so no ±.
   Solo runs are never pooled with the two-agent runs.
   Kimi costs are the actual OpenRouter charges; the rest are token counts at list prices. Terra ran through OpenAI's API
-  and is priced at OpenRouter's list price for it, which came within 1% of OpenAI's charge for r087.</p>
+  and is priced at OpenRouter's list price for it, which came within 1% of OpenAI's charge for r087.
+  Mistral 5 Flash is priced at its full list price, though OpenRouter charged half during a launch discount, and its
+  costs include the subagents it launched.</p>
 
 <h2 id="changes">Changes from rs-sdk and rs-bench</h2>
 <p>The main results (r047 onward) have all of these. The screening runs in the appendix had only the dialogue text and the kill ledger.</p>
@@ -647,6 +701,8 @@ for (const [m, run, cost, score, en, share, spt, cpm, rng] of R1) {
     'GPT-6.2 Sol': [['r090', 1.0582, 114.15, 49], ['r091', 1.2203, 121.81, 48], ['r092', 1.7353, 94.18, 39]],
     'GPT-6.1 Sol': [['r053', 1.4761, 113.25, 44], ['r054', 1.4191, 93.91, 39], ['r055', 1.7976, 86.10, 37]],
     'GPT-6.1 Terra': [['r087', 1.2010, 75.49, 35], ['r088', 1.1588, 82.21, 38], ['r089', 1.1898, 81.30, 37]],
+    'Mistral 5 Flash': [['r093', 0.4286, 49.85, 25], ['r094', 0.4931, 69.36, 32], ['r095', 0.7423, 50.29, 26]],
+    'DeepSeek V4.1 Flash 1214': [['r096', 0.3662, 50.03, 26], ['r097', 0.3484, 54.77, 28], ['r098', 0.2724, 59.39, 30]],
     'DeepSeek V4.1 Flash': [['r047', 0.1421, 19.11, 15], ['r048', 0.1507, 36.66, 21], ['r049', 0.0970, 38.28, 23]],
     'HY4 Preview': [['r070', 0.3194, 14.08, 12], ['r071', 0.5832, 40.62, 23], ['r072', 0.4623, 23.80, 17]],
     'Kimi K3': [['r073', 2.4326, 22.54, 14], ['r074', 2.8383, 28.11, 18], ['r075', 2.0759, 19.21, 14]],
@@ -660,11 +716,11 @@ for (const [m, run, cost, score, en, share, spt, cpm, rng] of R1) {
     'GPT-6.1 Sol': [['r081', 0.6081, 72.93, 33], ['r082', 0.6911, 83.56, 36], ['r083', 0.6746, 108.77, 46]],
     'DeepSeek V4.1 Flash': [['r078', 0.0673, 23.40, 16], ['r079', 0.0639, 22.87, 16], ['r080', 0.0560, 44.31, 22]],
   };
-  const COLOR = { 'GPT-6.2 Sol': 'var(--m-sol)', 'GPT-6.1 Sol': 'var(--m-sol)', 'GPT-6.1 Terra': 'var(--m-sol)','DeepSeek V4.1 Flash': 'var(--m-deepseek)', 'Qwen3.8 Flash': 'var(--m-qwen)', 'Haiku 5.5': 'var(--m-haiku)', 'GLM-5.3 Flash': 'var(--m-glm)', 'HY4 Preview': 'var(--m-hy4)', 'Kimi K3': 'var(--m-kimi)', 'Kimi K3.1 Pro': 'var(--m-kimi)' };
+  const COLOR = { 'GPT-6.2 Sol': 'var(--m-sol)', 'GPT-6.1 Sol': 'var(--m-sol)', 'GPT-6.1 Terra': 'var(--m-sol)','DeepSeek V4.1 Flash': 'var(--m-deepseek)', 'Qwen3.8 Flash': 'var(--m-qwen)', 'Haiku 5.5': 'var(--m-haiku)', 'GLM-5.3 Flash': 'var(--m-glm)', 'HY4 Preview': 'var(--m-hy4)', 'Kimi K3': 'var(--m-kimi)', 'Kimi K3.1 Pro': 'var(--m-kimi)', 'Mistral 5 Flash': 'var(--m-mistral)', 'DeepSeek V4.1 Flash 1214': 'var(--m-deepseek)' };
   // Models sharing a colour with their family get a diamond instead of a circle.
-  const DIAMOND = new Set(['Kimi K3.1 Pro']);
+  const DIAMOND = new Set(['Kimi K3.1 Pro', 'DeepSeek V4.1 Flash 1214']);
   // Label offsets [dx, dy, anchor] for the means.
-  const off = { 'GPT-6.2 Sol': [-12, 4, 'end'], 'GPT-6.1 Sol': [12, 4, 'start'], 'GPT-6.1 Terra': [12, 4, 'start'], 'DeepSeek V4.1 Flash': [12, 4, 'start'], 'Qwen3.8 Flash': [12, 4, 'start'], 'Haiku 5.5': [4, -13, 'middle'], 'GLM-5.3 Flash': [-4, 22, 'middle'], 'HY4 Preview': [12, 4, 'start'], 'Kimi K3': [-12, 4, 'end'], 'Kimi K3.1 Pro': [-13, 4, 'end'] };
+  const off = { 'GPT-6.2 Sol': [-12, 4, 'end'], 'GPT-6.1 Sol': [12, 4, 'start'], 'GPT-6.1 Terra': [12, 4, 'start'], 'DeepSeek V4.1 Flash': [12, 4, 'start'], 'Qwen3.8 Flash': [12, 4, 'start'], 'Haiku 5.5': [4, -13, 'middle'], 'GLM-5.3 Flash': [-4, 22, 'middle'], 'HY4 Preview': [12, 4, 'start'], 'Kimi K3': [-12, 4, 'end'], 'Kimi K3.1 Pro': [-13, 4, 'end'], 'Mistral 5 Flash': [12, 4, 'start'], 'DeepSeek V4.1 Flash 1214': [-13, 4, 'end'] };
   const box = document.getElementById('main-chart'), svg = box.querySelector('svg'), tip = box.querySelector('.tip');
   const W = 900, H = 400, L = 56, R = 24, T = 16, B = 46;
   const x0 = Math.log(0.02), x1 = Math.log(3.5), yMax = 140;
