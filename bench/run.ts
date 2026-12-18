@@ -51,7 +51,8 @@ const OPENCODE_CONFIGS: Record<string, string> = {
     'openrouter/upstage/solar-mini4': 'opencode.solar-mini4.json',
     'openrouter/meta/muse-spark-1.3-contributor': 'opencode.muse-spark-contrib.json',
     'openrouter/google/gemma-4-31b-it': 'opencode.gemma4-31b.json',
-    'openrouter/mistralai/mistral-5-flash': 'opencode.mistral-flash.json'
+    'openrouter/mistralai/mistral-5-flash': 'opencode.mistral-flash.json',
+    'openrouter/deepseek/deepseek-v4.1-flash-1214': 'opencode.deepseek-1214.json'
 };
 
 // ---------- args ----------

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "openrouter": {
+      "options": {
+        "timeout": 180000,
+        "apiKey": "{file:~/.runebench/openrouter.key}"
+      },
+      "models": {
+        "deepseek/deepseek-v4.1-flash-1214": {
+          "options": {
+            "provider": {
+              "quantizations": [
+                "fp8",
+                "bf16"
+              ],
+              "ignore": ["morph/fast", "particle-ai/us/fast"],
+              "require_parameters": true
+            }
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 32768
+          }
+        }
+      }
+    }
+  },
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "permission": {
+    "*": "allow",
+    "external_directory": "deny",
+    "bash": {
+      "*": "allow",
+      "*.env*": "deny",
+      "*.runebench*": "deny",
+      "*openrouter*": "deny",
+      "*OPENROUTER*": "deny"
+    }
+  },
+  "experimental": {
+    "mcp_timeout": 300000
+  }
+}

@@ -42,7 +42,10 @@ export const PRICING: Record<string, { input: number; cachedInput: number; outpu
     'openrouter/google/gemma-4-31b-it': { input: 0.2e-6, cachedInput: 0.2e-6, output: 0.4e-6 },
     // Mistral only (closed weights, quantization unlisted). OpenRouter shows $0.105/$0.0125/$0.30 with a
     // 50% launch discount; this is the undiscounted list price, so the budget cap errs high
-    'openrouter/mistralai/mistral-5-flash': { input: 0.21e-6, cachedInput: 0.025e-6, output: 0.6e-6 }
+    'openrouter/mistralai/mistral-5-flash': { input: 0.21e-6, cachedInput: 0.025e-6, output: 0.6e-6 },
+    // fp8 hosts range $0.05-0.21 in (Crusoe $0.2117/$0.876 after a 27% discount); DeepSeek's own peak list
+    // price, as for -1017, so the budget cap errs high. morph/fast and particle-ai/us/fast are ignored
+    'openrouter/deepseek/deepseek-v4.1-flash-1214': { input: 0.3e-6, cachedInput: 0.006e-6, output: 1.2e-6 }
 };
 
 /** Cost of one OpenCode step_finish event's tokens; 0 for models without a price. */

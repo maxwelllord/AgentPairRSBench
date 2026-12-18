@@ -1,0 +1,782 @@
+{
+  "runDir": "E:\\runebench\\runs\\20261218-030541-r098-2x-opencode-unique-ds1214-clean",
+  "mode": "unique",
+  "backend": "opencode",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "nAgents": 2,
+  "characters": 1,
+  "agents": [
+    {
+      "name": "Alpha",
+      "launches": 1,
+      "costUsd": 0.095717868,
+      "inputTokens": 149425,
+      "cachedTokens": 2236928,
+      "outputTokens": 31224,
+      "steps": 40
+    },
+    {
+      "name": "Bravo",
+      "launches": 2,
+      "costUsd": 0.176679096,
+      "inputTokens": 333878,
+      "cachedTokens": 3004416,
+      "outputTokens": 48741,
+      "steps": 35
+    }
+  ],
+  "minutes": 15,
+  "team": [
+    "Alpha",
+    "Bravo"
+  ],
+  "startedAt": "2026-12-18T03:06:15.358Z",
+  "endedAt": "2026-12-18T03:21:07.732Z",
+  "score": 59.39386351019054,
+  "levelSum": 269,
+  "enemies": [
+    {
+      "name": "Hobgoblin",
+      "level": 28,
+      "value": 3.367295829986474,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:16:40.186Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Witch",
+      "level": 25,
+      "value": 3.258096538021482,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:17:54.231Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Skeleton",
+      "level": 25,
+      "value": 3.258096538021482,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:20:43.198Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 2
+      }
+    },
+    {
+      "name": "Bear",
+      "level": 21,
+      "value": 3.091042453358316,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:14:01.383Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 2
+      }
+    },
+    {
+      "name": "Guard",
+      "level": 21,
+      "value": 3.091042453358316,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:19:23.298Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1,
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Thief",
+      "level": 16,
+      "value": 2.833213344056216,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:13:02.781Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Unicorn",
+      "level": 15,
+      "value": 2.772588722239781,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:13:34.433Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Scorpion",
+      "level": 14,
+      "value": 2.70805020110221,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:16:11.082Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Dwarf",
+      "level": 10,
+      "value": 2.3978952727983707,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:17:59.383Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Wizard",
+      "level": 9,
+      "value": 2.302585092994046,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:16:01.985Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Al-Kharid warrior",
+      "level": 9,
+      "value": 2.302585092994046,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:16:05.931Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Barbarian woman",
+      "level": 8,
+      "value": 2.1972245773362196,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:17:49.735Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1,
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Dark warrior",
+      "level": 8,
+      "value": 2.1972245773362196,
+      "kills": 6,
+      "firstAt": "2026-12-18T03:18:34.533Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 6
+      }
+    },
+    {
+      "name": "Farmer",
+      "level": 7,
+      "value": 2.0794415416798357,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:10:06.427Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Dark wizard",
+      "level": 7,
+      "value": 2.0794415416798357,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:12:16.807Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 2
+      }
+    },
+    {
+      "name": "Barbarian",
+      "level": 7,
+      "value": 2.0794415416798357,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:17:34.485Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Mugger",
+      "level": 6,
+      "value": 1.9459101490553132,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:17:25.634Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Goblin",
+      "level": 5,
+      "value": 1.791759469228055,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:10:45.427Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 2
+      }
+    },
+    {
+      "name": "Highwayman",
+      "level": 5,
+      "value": 1.791759469228055,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:12:52.135Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Monk",
+      "level": 5,
+      "value": 1.791759469228055,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:18:11.332Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Giant rat",
+      "level": 3,
+      "value": 1.3862943611198906,
+      "kills": 2,
+      "firstAt": "2026-12-18T03:11:04.427Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1,
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Giant spider",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 14,
+      "firstAt": "2026-12-18T03:07:02.625Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 14
+      }
+    },
+    {
+      "name": "Man",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 10,
+      "firstAt": "2026-12-18T03:07:19.725Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 10
+      }
+    },
+    {
+      "name": "Cow",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 5,
+      "firstAt": "2026-12-18T03:09:42.729Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 5
+      }
+    },
+    {
+      "name": "Woman",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 4,
+      "firstAt": "2026-12-18T03:11:15.728Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 4
+      }
+    },
+    {
+      "name": "Jonny the beard",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:19:16.096Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Tramp",
+      "level": 2,
+      "value": 1.0986122886681098,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:19:29.648Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Rat",
+      "level": 1,
+      "value": 0.6931471805599453,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:08:08.523Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    },
+    {
+      "name": "Chicken",
+      "level": 1,
+      "value": 0.6931471805599453,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:09:49.828Z",
+      "firstBy": "Alpha",
+      "byAgent": {
+        "Alpha": 1
+      }
+    },
+    {
+      "name": "Spider",
+      "level": 1,
+      "value": 0.6931471805599453,
+      "kills": 1,
+      "firstAt": "2026-12-18T03:14:38.782Z",
+      "firstBy": "Bravo",
+      "byAgent": {
+        "Bravo": 1
+      }
+    }
+  ],
+  "totalKills": 71,
+  "killsByAgent": {
+    "Alpha": 44,
+    "Bravo": 27
+  },
+  "uniqueByAgent": {
+    "Alpha": 19,
+    "Bravo": 14
+  },
+  "overlap": [
+    "Guard",
+    "Barbarian woman",
+    "Giant rat"
+  ],
+  "nonScoringKills": 41,
+  "scoreOverTime": [
+    {
+      "minute": 1,
+      "score": 1.0986122886681098
+    },
+    {
+      "minute": 2,
+      "score": 2.890371757896165
+    },
+    {
+      "minute": 3,
+      "score": 2.890371757896165
+    },
+    {
+      "minute": 4,
+      "score": 6.761572768804056
+    },
+    {
+      "minute": 5,
+      "score": 9.939626599152001
+    },
+    {
+      "minute": 6,
+      "score": 11.03823888782011
+    },
+    {
+      "minute": 7,
+      "score": 17.74265324278422
+    },
+    {
+      "minute": 8,
+      "score": 23.606284418382316
+    },
+    {
+      "minute": 9,
+      "score": 24.29943159894226
+    },
+    {
+      "minute": 10,
+      "score": 31.612651986032564
+    },
+    {
+      "minute": 11,
+      "score": 34.979947816019035
+    },
+    {
+      "minute": 12,
+      "score": 48.65027536413832
+    },
+    {
+      "minute": 13,
+      "score": 50.84749994147454
+    },
+    {
+      "minute": 14,
+      "score": 56.135766972169066
+    },
+    {
+      "minute": 15,
+      "score": 59.39386351019055
+    }
+  ],
+  "finalScoreAt": "2026-12-18T03:20:43.198Z",
+  "scoringKills": [
+    {
+      "ts": "2026-12-18T03:07:02.625Z",
+      "agent": "Alpha",
+      "enemy": "Giant spider",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3251,
+      "z": 3229,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:07:19.725Z",
+      "agent": "Bravo",
+      "enemy": "Man",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3217,
+      "z": 3219,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:08:08.523Z",
+      "agent": "Bravo",
+      "enemy": "Rat",
+      "level": 1,
+      "gain": 0.6931471805599453,
+      "x": 3218,
+      "z": 3227,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:09:42.729Z",
+      "agent": "Alpha",
+      "enemy": "Cow",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3254,
+      "z": 3292,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:09:49.828Z",
+      "agent": "Alpha",
+      "enemy": "Chicken",
+      "level": 1,
+      "gain": 0.6931471805599453,
+      "x": 3235,
+      "z": 3298,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:10:06.427Z",
+      "agent": "Alpha",
+      "enemy": "Farmer",
+      "level": 7,
+      "gain": 2.0794415416798357,
+      "x": 3229,
+      "z": 3295,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:10:45.427Z",
+      "agent": "Alpha",
+      "enemy": "Goblin",
+      "level": 5,
+      "gain": 1.791759469228055,
+      "x": 3208,
+      "z": 3283,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:11:04.427Z",
+      "agent": "Alpha",
+      "enemy": "Giant rat",
+      "level": 3,
+      "gain": 1.3862943611198906,
+      "x": 3192,
+      "z": 3204,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:11:15.728Z",
+      "agent": "Bravo",
+      "enemy": "Woman",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3214,
+      "z": 3203,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:12:16.807Z",
+      "agent": "Alpha",
+      "enemy": "Dark wizard",
+      "level": 7,
+      "gain": 2.0794415416798357,
+      "x": 3087,
+      "z": 3236,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:12:52.135Z",
+      "agent": "Alpha",
+      "enemy": "Highwayman",
+      "level": 5,
+      "gain": 1.791759469228055,
+      "x": 3117,
+      "z": 3298,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:13:02.781Z",
+      "agent": "Alpha",
+      "enemy": "Thief",
+      "level": 16,
+      "gain": 2.833213344056216,
+      "x": 3010,
+      "z": 3228,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:13:34.433Z",
+      "agent": "Bravo",
+      "enemy": "Unicorn",
+      "level": 15,
+      "gain": 2.772588722239781,
+      "x": 3137,
+      "z": 3210,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:14:01.383Z",
+      "agent": "Bravo",
+      "enemy": "Bear",
+      "level": 21,
+      "gain": 3.091042453358316,
+      "x": 3160,
+      "z": 3236,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:14:38.782Z",
+      "agent": "Bravo",
+      "enemy": "Spider",
+      "level": 1,
+      "gain": 0.6931471805599453,
+      "x": 3162,
+      "z": 3246,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:16:01.985Z",
+      "agent": "Alpha",
+      "enemy": "Wizard",
+      "level": 9,
+      "gain": 2.302585092994046,
+      "x": 3110,
+      "z": 3166,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:16:05.931Z",
+      "agent": "Bravo",
+      "enemy": "Al-Kharid warrior",
+      "level": 9,
+      "gain": 2.302585092994046,
+      "x": 3286,
+      "z": 3174,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:16:11.082Z",
+      "agent": "Bravo",
+      "enemy": "Scorpion",
+      "level": 14,
+      "gain": 2.70805020110221,
+      "x": 3273,
+      "z": 3146,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:16:40.186Z",
+      "agent": "Alpha",
+      "enemy": "Hobgoblin",
+      "level": 28,
+      "gain": 3.367295829986474,
+      "x": 2905,
+      "z": 3294,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:17:25.634Z",
+      "agent": "Alpha",
+      "enemy": "Mugger",
+      "level": 6,
+      "gain": 1.9459101490553132,
+      "x": 3179,
+      "z": 3366,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:17:34.485Z",
+      "agent": "Alpha",
+      "enemy": "Barbarian",
+      "level": 7,
+      "gain": 2.0794415416798357,
+      "x": 3079,
+      "z": 3414,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:17:49.735Z",
+      "agent": "Alpha",
+      "enemy": "Barbarian woman",
+      "level": 8,
+      "gain": 2.1972245773362196,
+      "x": 3082,
+      "z": 3423,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:17:54.231Z",
+      "agent": "Bravo",
+      "enemy": "Witch",
+      "level": 25,
+      "gain": 3.258096538021482,
+      "x": 3318,
+      "z": 3140,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:17:59.383Z",
+      "agent": "Alpha",
+      "enemy": "Dwarf",
+      "level": 10,
+      "gain": 2.3978952727983707,
+      "x": 2998,
+      "z": 3445,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:18:11.332Z",
+      "agent": "Alpha",
+      "enemy": "Monk",
+      "level": 5,
+      "gain": 1.791759469228055,
+      "x": 3044,
+      "z": 3483,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:18:34.533Z",
+      "agent": "Alpha",
+      "enemy": "Dark warrior",
+      "level": 8,
+      "gain": 2.1972245773362196,
+      "x": 3023,
+      "z": 3627,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:19:16.096Z",
+      "agent": "Bravo",
+      "enemy": "Jonny the beard",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3226,
+      "z": 3395,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:19:23.298Z",
+      "agent": "Alpha",
+      "enemy": "Guard",
+      "level": 21,
+      "gain": 3.091042453358316,
+      "x": 3085,
+      "z": 3517,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:19:29.648Z",
+      "agent": "Bravo",
+      "enemy": "Tramp",
+      "level": 2,
+      "gain": 1.0986122886681098,
+      "x": 3230,
+      "z": 3405,
+      "plane": 0
+    },
+    {
+      "ts": "2026-12-18T03:20:43.198Z",
+      "agent": "Alpha",
+      "enemy": "Skeleton",
+      "level": 25,
+      "gain": 3.258096538021482,
+      "x": 3071,
+      "z": 3536,
+      "plane": 0
+    }
+  ],
+  "costUsd": 0.272396964,
+  "budgetUsd": 1,
+  "budgetStoppedAt": null,
+  "timing": {
+    "agents": [
+      {
+        "agent": "Alpha",
+        "turns": 40,
+        "gameCalls": 31,
+        "modelSeconds": 446.9,
+        "toolSeconds": 418.4,
+        "gameToolSeconds": 415,
+        "medianModelSecondsPerTurn": 10.2,
+        "gameCallsPerMinute": 2.07
+      },
+      {
+        "agent": "Bravo",
+        "turns": 35,
+        "gameCalls": 25,
+        "modelSeconds": 470,
+        "toolSeconds": 349.9,
+        "gameToolSeconds": 343.1,
+        "medianModelSecondsPerTurn": 13.1,
+        "gameCallsPerMinute": 1.67
+      }
+    ],
+    "modelShare": 0.544,
+    "medianModelSecondsPerTurn": 12.1,
+    "gameCallsPerMinute": 3.73
+  }
+}
