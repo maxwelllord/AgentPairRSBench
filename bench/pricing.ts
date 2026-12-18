@@ -28,6 +28,9 @@ export const PRICING: Record<string, { input: number; cachedInput: number; outpu
     // fp8/bf16 hosts range $0.13-0.175 in; the dearest (Venice), so the budget cap errs high
     'openrouter/xiaomi/mimo-v2.6-flash': { input: 0.175e-6, cachedInput: 0.00375e-6, output: 0.35e-6 },
     'openrouter/google/gemini-4-argon': { input: 2e-6, cachedInput: 0.1e-6, output: 10e-6, cacheWrite: 0.1875e-6 },
+    // gemini-helium: Google's standard list price ($1.50 in, $0.075 cached, $7.50 out per 1M), the same on AI
+    // Studio and Vertex. The flex (0.5x) and priority (1.8x) endpoints are ignored
+    'openrouter/google/gemini-helium': { input: 1.5e-6, cachedInput: 0.075e-6, output: 7.5e-6 },
     'openrouter/meta/muse-wonder': { input: 4e-6, cachedInput: 0.2e-6, output: 20e-6 },
     // free variant (paid is $0.60/$2.40)
     'openrouter/nvidia/nemotron-3-ultra-550b-a55b:free': { input: 0, cachedInput: 0, output: 0 },

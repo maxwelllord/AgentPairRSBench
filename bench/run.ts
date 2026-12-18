@@ -43,6 +43,7 @@ const OPENCODE_CONFIGS: Record<string, string> = {
     'openrouter/google/gemini-3.8-flash': 'opencode.gemini-flash.json',
     'openrouter/xiaomi/mimo-v2.6-flash': 'opencode.mimo-flash.json',
     'openrouter/google/gemini-4-argon': 'opencode.gemini-argon.json',
+    'openrouter/google/gemini-helium': 'opencode.gemini-helium.json',
     'openrouter/meta/muse-wonder': 'opencode.muse-wonder.json',
     'openrouter/nvidia/nemotron-3-ultra-550b-a55b:free': 'opencode.nemotron-ultra-free.json',
     'openrouter/nvidia/nemotron-3-ultra-550b-a55b': 'opencode.nemotron-ultra.json',
