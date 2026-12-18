@@ -50,7 +50,8 @@ const OPENCODE_CONFIGS: Record<string, string> = {
     'openrouter/openai/gpt-6-luna': 'opencode.gpt-luna.json',
     'openrouter/upstage/solar-mini4': 'opencode.solar-mini4.json',
     'openrouter/meta/muse-spark-1.3-contributor': 'opencode.muse-spark-contrib.json',
-    'openrouter/google/gemma-4-31b-it': 'opencode.gemma4-31b.json'
+    'openrouter/google/gemma-4-31b-it': 'opencode.gemma4-31b.json',
+    'openrouter/mistralai/mistral-5-flash': 'opencode.mistral-flash.json'
 };
 
 // ---------- args ----------

@@ -39,7 +39,10 @@ export const PRICING: Record<string, { input: number; cachedInput: number; outpu
     'openrouter/upstage/solar-mini4': { input: 0.05e-6, cachedInput: 0.005e-6, output: 0.2e-6 },
     'openrouter/meta/muse-spark-1.3-contributor': { input: 0.1e-6, cachedInput: 0.002e-6, output: 0.2e-6 },
     // fp8/bf16 hosts mostly $0.14-0.20 in (SiliconFlow $0.75); most list no cache price
-    'openrouter/google/gemma-4-31b-it': { input: 0.2e-6, cachedInput: 0.2e-6, output: 0.4e-6 }
+    'openrouter/google/gemma-4-31b-it': { input: 0.2e-6, cachedInput: 0.2e-6, output: 0.4e-6 },
+    // Mistral only (closed weights, quantization unlisted). OpenRouter shows $0.105/$0.0125/$0.30 with a
+    // 50% launch discount; this is the undiscounted list price, so the budget cap errs high
+    'openrouter/mistralai/mistral-5-flash': { input: 0.21e-6, cachedInput: 0.025e-6, output: 0.6e-6 }
 };
 
 /** Cost of one OpenCode step_finish event's tokens; 0 for models without a price. */
