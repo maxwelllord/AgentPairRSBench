@@ -10,7 +10,8 @@ Run labels so far: `ds-clean` (DeepSeek V4.1 Flash), `sol-clean` (GPT-6.1 Sol), 
 `haiku-clean`, `glm-flash-clean`, `hy4-clean` (HY4 Preview), `kimi-clean` (Kimi K3), `kimi31-pro-clean`
 (Kimi K3.1 Pro, one run only: r076),
 `terra-clean` (GPT-6.1 Terra, through OpenAI's API: see below), `sol62-clean` (GPT-6.2 Sol),
-`mistral-flash-clean` (Mistral 5 Flash), `ds1214-clean` (DeepSeek V4.1 Flash 1214).
+`mistral-flash-clean` (Mistral 5 Flash), `ds1214-clean` (DeepSeek V4.1 Flash 1214),
+`gemini-helium-clean` (Gemini Helium).
 
 ## Fixed conditions
 
@@ -169,7 +170,8 @@ Models appear in order of mean score everywhere: tabs, legend, summary table, al
      "#ffffff"`, then `--mode dark --surface "#1b1f24"`;
    - eight colours is the limit (Mistral took the eighth, magenta, which passes `--pairs all` in both modes). A newer
      model of a family already on the chart reuses the family's colour with a diamond marker (`DIAMOND` in the chart code, `class="diamond"` on its legend and table dots), as Kimi K3.1 Pro
-     does beside Kimi K3. Otherwise a ninth family needs a redesign.
+     does beside Kimi K3. Gemini Helium, the ninth family, has the neutral ink colour instead of a hue (it passes the separation checks; the
+     validator's lightness and chroma checks don't apply to a neutral). A tenth family needs a redesign.
    - a model with fewer than three runs says so in its run notes (`n = 1`), its legend entry, the chart caption
      and the table note, and shows no ±.
 4. **Tables:** a row in the summary table (mean score ± sd, the three run scores, cost, enemy types, deaths per
